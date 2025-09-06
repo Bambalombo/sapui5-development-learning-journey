@@ -1,7 +1,13 @@
 <mvc:View controllerName="sap.training.exc.controller.Overview"
           xmlns:mvc="sap.ui.core.mvc"  
           xmlns="sap.m">
-
-
-   
+    <App id="app">
+        <pages>
+            <Page title="SAP UI5 Training Exercise">
+                <content>
+                    <Text text="Welcome to SAP UI5 Training Exercise!" />
+                </content>
+            </Page>
+        </pages>
+    </App>
 </mvc:View>

@@ -4,13 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>SAP UI5 Training Exercise</title>
     <style>
         html, body, body > div, #container, #container-uiarea {
             height: 100%;
         }
     </style>
+    <script
+        id="sap-ui-bootstrap"
+        src="resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_fiori_3"
+        data-sap-ui-resourceroots='{
+            "sap.training.exc": "./"
+        }'
+        data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-async="true"
+        data-sap-ui-frameOptions="trusted">
+    </script>
 </head>
-<body>
-    
+<body class="sapUiBody">
+    <div data-sap-ui-component data-name="sap.training.exc" data-id="container" data-settings='{"id" : "sap.training.exc"}'></div>
 </body>
 </html>
